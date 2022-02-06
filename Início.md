@@ -27,6 +27,11 @@ pip install prettyprinter,json,pandas,sklearn,numpy
 apiKeyOMDB = ''
 apiKeyWatchMode = ''
 apiKeyTMDB = ''
-
 ```
+
+3°) Just run it!
+
+``
+python MovaCLI.py 
+``
 
