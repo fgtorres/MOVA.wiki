@@ -16,7 +16,7 @@ The MOVA is a Python library that uses:
 *  numpy
 
 For install this library use the CLI command below
-`
+``
 pip install PrettyPrinter,json,pandas,sklearn,numpy 
+``
 
-`
