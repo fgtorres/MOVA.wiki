@@ -25,7 +25,9 @@ pip install prettyprinter,json,pandas,sklearn,numpy
 
 ``
 apiKeyOMDB = ''
+
 apiKeyWatchMode = ''
+
 apiKeyTMDB = ''
 ``
 
