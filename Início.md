@@ -15,8 +15,17 @@ The MOVA is a Python library that uses:
 *  sklearn
 *  numpy
 
-For install this library use the CLI command below
+1°)For install this library use the CLI command below:
+
 ``
-pip install PrettyPrinter,json,pandas,sklearn,numpy 
+pip install prettyprinter,json,pandas,sklearn,numpy 
+``
+
+2°)The next step is to set up a access keys of sources on settings path, creating a new file with filename "APIKeys.py". The contents of this file must be:
+
+``
+apiKeyOMDB = ''
+apiKeyWatchMode = ''
+apiKeyTMDB = ''
 ``
 
