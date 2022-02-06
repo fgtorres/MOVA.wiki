@@ -23,11 +23,10 @@ pip install prettyprinter,json,pandas,sklearn,numpy
 
 2°)The next step is to set up a access keys of sources on settings path, creating a new file with filename "APIKeys.py". The contents of this file must be:
 
-``
+```
 apiKeyOMDB = ''
-
 apiKeyWatchMode = ''
-
 apiKeyTMDB = ''
-``
+
+```
 
